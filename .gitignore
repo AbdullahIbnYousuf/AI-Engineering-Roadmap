@@ -1,0 +1,15 @@
+node_modules/
+/roadmap-ui/node_modules/
+dist/
+/roadmap-ui/dist/
+.DS_Store
+.env
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.idea/
+.vscode/
+/.pnp/
+.pnp.js
